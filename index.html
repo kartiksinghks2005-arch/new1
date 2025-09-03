@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://unpkg.com/tailwindcss@^1.0/dist/tailwind.min.css" rel="stylesheet">
+    
+    <title>OTT Ecommerce</title>
+</head>
+<body>
+    <header class="text-gray-600 body-font">
+  <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
+    <a class="flex title-font font-medium items-center text-gray-900 mb-4 md:mb-0">
+      <svg xmlns="http://www.w3.org/2000/Svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-10 h-10 text-white p-2 bg-indigo-500 rounded-full" viewBox="0 0 24 24"> <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path> </svg>
+     
+      <span class="ml-3 text-xl">PRIME TIMES</span>
+    </a>
+    <nav class="md:ml-auto md:mr-auto flex flex-wrap items-center text-base justify-center">
+      <a class="mr-5 hover:text-gray-900">Home</a>
+      <a class="mr-5 hover:text-gray-900">About</a>
+      <a class="mr-5 hover:text-gray-900">Services</a>
+      <a class="mr-5 hover:text-gray-900">Contact</a>
+    </nav>
+    <a href="login.html">
+    <button class="inline-flex items-center bg-gray-100 border-0 py-1 px-3 focus:outline-none hover:bg-gray-200 rounded text-base mt-4 md:mt-0">Enroll now
+      <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 ml-1" viewBox="0 0 24 24">
+        <path d="M5 12h14M12 5l7 7-7 7"></path>
+      </svg>
+    </button>
+    </a>
+  </div>
+</header>
+    <section class="text-gray-600 body-font">
+  <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
+    
+    <!-- Left Content -->
+    <div class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
+      <h1 class="title-font sm:text-4xl text-3xl mb-4 font-bold text-gray-900">
+        Stream Smarter with All Your Favorite OTTs
+        <br class="hidden lg:inline-block">Netflix, Prime, Disney+ & More
+      </h1>
+      <p class="mb-8 leading-relaxed text-lg text-gray-700">
+        Compare, explore, and subscribe to the top OTT platforms—all in one place. 
+        From movies and web series to live sports and originals, find the right plan that fits your 
+        entertainment needs and budget.
+      </p>
+      <div class="flex justify-center">
+        <a href="#plans" class="inline-flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded text-lg transition">
+          View Subscription Plans
+        </a>
+        <a href="#platforms" class="ml-4 inline-flex text-gray-700 bg-gray-100 border-0 py-2 px-6 focus:outline-none hover:bg-gray-200 rounded text-lg transition">
+          Explore Platforms
+        </a>
+      </div>
+    </div>
+
+    <!-- Right Image -->
+    <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6">
+      <img class="object-cover object-center rounded shadow-lg" alt="OTT Platforms" src="ott.jpg.png">
+    </div>
+    
+  </div>
+</section>
+
+<hr>
+<section class="text-gray-600 body-font overflow-hidden">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-col text-center w-full mb-20">
+      <h1 class="sm:text-4xl text-3xl font-medium title-font mb-2 text-gray-900">OTT SUBSCRIPTION PRICING</h1>
+      <p class="lg:w-2/3 mx-auto leading-relaxed text-base text-gray-500">Choose your favorite streaming platform at the best price.</p>
+    </div>
+    <div class="flex flex-wrap -m-4">
+
+      <!-- Netflix -->
+      <div class="p-4 xl:w-1/4 md:w-1/2 w-full">
+        <div class="h-full p-6 rounded-lg border-2 border-gray-300 flex flex-col relative overflow-hidden">
+          <div class="flex items-center mb-4">
+            <h2 class="text-lg font-medium text-gray-900 mr-2">Netflix</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix" class="h-6">
+          </div>
+          <h1 class="text-4xl text-gray-900 pb-4 mb-4 border-b border-gray-200 leading-none">₹199 <span class="text-lg font-normal text-gray-500">/mo</span></h1>
+          <ul class="mb-6 text-gray-600">
+            <li>✔ HD Streaming</li>
+            <li>✔ 1 Device</li>
+            <li>✔ Movies & Series</li>
+          </ul>
+          <button class="mt-auto text-white bg-red-600 border-0 py-2 px-4 w-full focus:outline-none hover:bg-red-700 rounded">Subscribe</button>
+        </div>
+      </div>
+
+      <!-- Disney+ Hotstar -->
+      <div class="p-4 xl:w-1/4 md:w-1/2 w-full">
+        <div class="h-full p-6 rounded-lg border-2 border-indigo-500 flex flex-col relative overflow-hidden">
+          <div class="flex items-center mb-4">
+            <h2 class="text-lg font-medium text-gray-900 mr-2">Disney+ Hotstar</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Disney%2B_Hotstar_logo.svg" alt="Hotstar" class="h-6">
+          </div>
+          <h1 class="text-4xl text-gray-900 pb-4 mb-4 border-b border-gray-200 leading-none">₹1499 <span class="text-lg font-normal text-gray-500">/yr</span></h1>
+          <ul class="mb-6 text-gray-600">
+            <li>✔ 4K Streaming</li>
+            <li>✔ 2 Devices</li>
+            <li>✔ Sports + Movies + Shows</li>
+          </ul>
+          <button class="mt-auto text-white bg-indigo-500 border-0 py-2 px-4 w-full focus:outline-none hover:bg-indigo-600 rounded">Subscribe</button>
+        </div>
+      </div>
+
+      <!-- SonyLIV -->
+      <div class="p-4 xl:w-1/4 md:w-1/2 w-full">
+        <div class="h-full p-6 rounded-lg border-2 border-gray-300 flex flex-col relative overflow-hidden">
+          <div class="flex items-center mb-4">
+            <h2 class="text-lg font-medium text-gray-900 mr-2">SonyLIV</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/SonyLIV_logo.svg" alt="SonyLIV" class="h-6">
+          </div>
+          <h1 class="text-4xl text-gray-900 pb-4 mb-4 border-b border-gray-200 leading-none">₹299 <span class="text-lg font-normal text-gray-500">/mo</span></h1>
+          <ul class="mb-6 text-gray-600">
+            <li>✔ Live TV & Sports</li>
+            <li>✔ Movies & Originals</li>
+            <li>✔ Multiple Devices</li>
+          </ul>
+          <button class="mt-auto text-white bg-yellow-500 border-0 py-2 px-4 w-full focus:outline-none hover:bg-yellow-600 rounded">Subscribe</button>
+        </div>
+      </div>
+
+      <!-- Amazon Prime -->
+      <div class="p-4 xl:w-1/4 md:w-1/2 w-full">
+        <div class="h-full p-6 rounded-lg border-2 border-gray-300 flex flex-col relative overflow-hidden">
+          <div class="flex items-center mb-4">
+            <h2 class="text-lg font-medium text-gray-900 mr-2">Amazon Prime</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Prime_Video.png" alt="Prime Video" class="h-6">
+          </div>
+          <h1 class="text-4xl text-gray-900 pb-4 mb-4 border-b border-gray-200 leading-none">₹1499 <span class="text-lg font-normal text-gray-500">/yr</span></h1>
+          <ul class="mb-6 text-gray-600">
+            <li>✔ Free Amazon Delivery</li>
+            <li>✔ Prime Music + Video</li>
+            <li>✔ Multiple Devices</li>
+          </ul>
+          <button class="mt-auto text-white bg-blue-600 border-0 py-2 px-4 w-full focus:outline-none hover:bg-blue-700 rounded">Subscribe</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<hr><section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap -m-4">
+      
+      <!-- Netflix -->
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a href="https://www.netflix.com" target="_blank" class="block relative h-48 rounded overflow-hidden bg-gray-100 flex items-center justify-center transition-transform duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg">
+          <img alt="Netflix" class="object-contain h-24 w-auto transition-transform duration-300 ease-in-out hover:scale-110" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg">
+        </a>
+        <div class="mt-4 text-center">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">OTT PLATFORM</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Netflix</h2>
+          <p class="mt-1">Starting at $6.99/month</p>
+        </div>
+      </div>
+
+      <!-- Amazon Prime Video -->
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a href="https://www.primevideo.com" target="_blank" class="block relative h-48 rounded overflow-hidden bg-gray-100 flex items-center justify-center transition-transform duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg">
+          <img alt="Amazon Prime Video" class="object-contain h-24 w-auto transition-transform duration-300 ease-in-out hover:scale-110" src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Prime_Video.png">
+        </a>
+        <div class="mt-4 text-center">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">OTT PLATFORM</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Amazon Prime Video</h2>
+          <p class="mt-1">Starting at $8.99/month</p>
+        </div>
+      </div>
+
+      <!-- Disney+ Hotstar -->
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a href="https://www.hotstar.com" target="_blank" class="block relative h-48 rounded overflow-hidden bg-gray-100 flex items-center justify-center transition-transform duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg">
+          <img alt="Disney+ Hotstar" class="object-contain h-24 w-auto transition-transform duration-300 ease-in-out hover:scale-110" src="https://upload.wikimedia.org/wikipedia/en/1/1a/Disney%2B_Hotstar_logo.png">
+        </a>
+        <div class="mt-4 text-center">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">OTT PLATFORM</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Disney+ Hotstar</h2>
+          <p class="mt-1">Starting at $5.99/month</p>
+        </div>
+      </div>
+
+      <!-- Sony LIV -->
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a href="https://www.sonyliv.com" target="_blank" class="block relative h-48 rounded overflow-hidden bg-gray-100 flex items-center justify-center transition-transform duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg">
+          <img alt="Sony LIV" class="object-contain h-24 w-auto transition-transform duration-300 ease-in-out hover:scale-110" src="https://upload.wikimedia.org/wikipedia/commons/8/84/SonyLIV_logo.png">
+        </a>
+        <div class="mt-4 text-center">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">OTT PLATFORM</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Sony LIV</h2>
+          <p class="mt-1">Starting at $4.99/month</p>
+        </div>
+      </div>
+
+      <!-- Zee5 -->
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a href="https://www.zee5.com" target="_blank" class="block relative h-48 rounded overflow-hidden bg-gray-100 flex items-center justify-center transition-transform duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg">
+          <img alt="Zee5" class="object-contain h-24 w-auto transition-transform duration-300 ease-in-out hover:scale-110" src="https://upload.wikimedia.org/wikipedia/en/2/22/ZEE5_logo.png">
+        </a>
+        <div class="mt-4 text-center">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">OTT PLATFORM</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Zee5</h2>
+          <p class="mt-1">Starting at $3.99/month</p>
+        </div>
+      </div>
+
+      <!-- Apple TV+ -->
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a href="https://tv.apple.com" target="_blank" class="block relative h-48 rounded overflow-hidden bg-gray-100 flex items-center justify-center transition-transform duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg">
+          <img alt="Apple TV+" class="object-contain h-24 w-auto transition-transform duration-300 ease-in-out hover:scale-110" src="https://upload.wikimedia.org/wikipedia/commons/1/19/Apple_TV%2B_logo.png">
+        </a>
+        <div class="mt-4 text-center">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">OTT PLATFORM</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Apple TV+</h2>
+          <p class="mt-1">$6.99/month</p>
+        </div>
+      </div>
+
+      <!-- Hulu -->
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a href="https://www.hulu.com" target="_blank" class="block relative h-48 rounded overflow-hidden bg-gray-100 flex items-center justify-center transition-transform duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg">
+          <img alt="Hulu" class="object-contain h-24 w-auto transition-transform duration-300 ease-in-out hover:scale-110" src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Hulu_Logo.svg">
+        </a>
+        <div class="mt-4 text-center">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">OTT PLATFORM</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">Hulu</h2>
+          <p class="mt-1">Starting at $7.99/month</p>
+        </div>
+      </div>
+
+      <!-- HBO Max -->
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a href="https://www.max.com" target="_blank" class="block relative h-48 rounded overflow-hidden bg-gray-100 flex items-center justify-center transition-transform duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg">
+          <img alt="HBO Max" class="object-contain h-24 w-auto transition-transform duration-300 ease-in-out hover:scale-110" src="https://upload.wikimedia.org/wikipedia/commons/1/17/HBO_Max_Logo.svg">
+        </a>
+        <div class="mt-4 text-center">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">OTT PLATFORM</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">HBO Max</h2>
+          <p class="mt-1">Starting at $9.99/month</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <hr>
+</section>
+
+<hr>
+<section class="text-gray-600 body-font relative">
+  <div class="container px-5 py-24 mx-auto">
+    
+    <!-- Map -->
+    <div class="bg-gray-300 rounded-lg overflow-hidden mb-10">
+      <iframe 
+        width="100%" 
+        height="400" 
+        frameborder="0" 
+        title="map" 
+        marginheight="0" 
+        marginwidth="0" 
+        scrolling="no" 
+        src="https://maps.google.com/maps?width=100%&height=600&hl=en&q=IMSEC%20Engineering%20College%20Adhyatmik%20Nagar%20201015&ie=UTF8&t=&z=14&iwloc=B&output=embed"
+        style="filter: grayscale(1) contrast(1.2) opacity(0.9);">
+      </iframe>
+    </div>
+
+    <!-- Contact Info + Form in one frame -->
+    <div class="bg-white rounded-lg shadow-lg p-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- Contact Info -->
+        <div>
+          <h2 class="title-font font-semibold text-gray-900 tracking-widest text-xs">ADDRESS</h2>
+          <p class="mt-1">IMSEC Engineering College, Adhyatmik Nagar, 201015<br>Dasna</p>
+          
+          <h2 class="title-font font-semibold text-gray-900 tracking-widest text-xs mt-6">EMAIL</h2>
+          <a class="text-indigo-500 leading-relaxed block">kartikisnghks2005@gmail.com</a>
+          
+          <h2 class="title-font font-semibold text-gray-900 tracking-widest text-xs mt-6">PHONE</h2>
+          <p class="leading-relaxed">+91 9837777006</p>
+        </div>
+
+        <!-- Contact Form -->
+        <div>
+          <h2 class="text-gray-900 text-lg mb-4 font-medium title-font">Contact us</h2>
+          <form>
+            <div class="mb-4">
+              <label for="name" class="leading-7 text-sm text-gray-600">Name</label>
+              <input type="text" id="name" name="name" 
+                     class="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-2 px-3 transition-colors duration-200 ease-in-out">
+            </div>
+            <div class="mb-4">
+              <label for="email" class="leading-7 text-sm text-gray-600">Email</label>
+              <input type="email" id="email" name="email" 
+                     class="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-2 px-3 transition-colors duration-200 ease-in-out">
+            </div>
+            <div class="mb-4">
+              <label for="message" class="leading-7 text-sm text-gray-600">Message</label>
+              <textarea id="message" name="message" 
+                        class="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 h-32 text-base outline-none text-gray-700 py-2 px-3 resize-none transition-colors duration-200 ease-in-out"></textarea>
+            </div>
+            <button class="text-white bg-indigo-500 border-0 py-2 px-6 rounded-lg focus:outline-none hover:bg-indigo-600 text-lg">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+</body>
+</html>
